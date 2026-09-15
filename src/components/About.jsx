@@ -1,81 +1,126 @@
 import React from "react";
 import { motion } from "framer-motion";
-import { assets } from "../assets/assets";
-import { aboutInfo } from "../assets/assets";
+import { assets, aboutInfo } from "../assets/assets";
 
 const About = () => {
   return (
-    <motion.div
+    <motion.section
       initial={{ opacity: 0, y: 50 }}
       whileInView={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.6, ease: "easeOut" }}
       viewport={{ once: true }}
       id="about"
-      className="py-20 bg-dark-200"
+      className="py-16 sm:py-20 lg:py-24 bg-dark-200"
     >
-      <div className="container mx-auto px-6">
-        <h2 className="text-3xl font-bold mb-4  text-center">
-          About<span className="text-purple">Me</span>
-        </h2>
-        <p className="text-gray-400 text-center max-w-2xl mx-auto mb-16">
-          Get to Know more about my background and passion
-        </p>
-        {/* image + my journey */}
-        <div className="flex flex-col md:flex-row items-center gap-12">
-          <div className="md:w-1/2 rounded-2xl overflow-hidden">
-            <motion.img
-              initial={{ opacity: 0, y: 50 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.9, ease: "easeOut" }}
-              viewport={{ once: false, amount: 0.2 }}
-              className="w-full h-full object-cover"
-              src={assets.profileImg}
-              alt="Profile"
-            />
-          </div>
-          {/* Text content */}
+      <div className="container mx-auto px-5 sm:px-8 lg:px-12">
+        
+        {/* Heading */}
+        <div className="text-center mb-12 sm:mb-16">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white">
+            About <span className="text-purple">Me</span>
+          </h2>
+
+          <p className="text-gray-400 mt-4 max-w-2xl mx-auto text-sm sm:text-base leading-relaxed">
+            Get to know more about my background, skills, and passion for
+            building modern web applications.
+          </p>
+        </div>
+
+        {/* Main Content */}
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+
+          {/* Profile Image */}
           <motion.div
-            initial={{ opacity: 0, y: 50 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.9, ease: "easeOut" }}
-            viewport={{ once: false, amount: 0.2 }}
-            className="md:w-1/2"
+            initial={{ opacity: 0, x: -50 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            transition={{ duration: 0.8, ease: "easeOut" }}
+            viewport={{ once: true, amount: 0.2 }}
+            className="w-full flex justify-center"
           >
-            <div className="rounded-2xl p-8">
-              <h3 className="text-2xl font-semibold mb-6">My Journey</h3>
-              <p className="text-gray-300 mb-6">
-                I’m a Front-End Developer with 1+ year of experience building modern,
-                 responsive, and user-friendly web interfaces. I started with basic 
-                 HTML/CSS projects and have grown into creating full web applications 
-                 using technologies like React, Tailwind, and JavaScript. I focus on 
-                 clean design, performance, and delivering smooth user experiences.
+            <div className="relative w-full max-w-md lg:max-w-lg group">
+              
+              {/* Glow */}
+              <div className="absolute -inset-1 bg-purple/30 rounded-3xl blur-xl opacity-60 group-hover:opacity-100 transition duration-500"></div>
+
+              {/* Image */}
+              <div className="relative overflow-hidden rounded-3xl border border-white/10 bg-dark-300">
+                <motion.img
+                  src={assets.profileImg}
+                  alt="Piyush Mishra"
+                  className="w-full h-[350px] sm:h-[420px] lg:h-[500px] object-cover"
+                  whileHover={{ scale: 1.03 }}
+                  transition={{ duration: 0.4 }}
+                />
+              </div>
+            </div>
+          </motion.div>
+
+          {/* Text Content */}
+          <motion.div
+            initial={{ opacity: 0, x: 50 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            transition={{ duration: 0.8, ease: "easeOut" }}
+            viewport={{ once: true, amount: 0.2 }}
+            className="w-full"
+          >
+            <div>
+              <span className="text-purple text-sm font-semibold uppercase tracking-widest">
+                My Journey
+              </span>
+
+              <h3 className="text-2xl sm:text-3xl font-bold text-white mt-2 mb-6">
+                Turning Ideas Into{" "}
+                <span className="text-purple">Web Experiences</span>
+              </h3>
+
+              <p className="text-gray-300 text-sm sm:text-base leading-7 mb-5">
+                I’m a Full Stack Developer with a strong foundation in
+                building modern, responsive, and user-friendly web
+                applications. I started my journey with HTML, CSS, and
+                JavaScript and gradually expanded my skills into modern
+                frontend and backend development.
               </p>
-              <p className="text-gray-300 mb-6">
-                When I'm not coding, I’m usually exploring new front-end technologies, 
-                experimenting with UI/UX ideas, or improving my skills through side
-                 projects. I believe in continuous learning and love pushing the 
-                 boundaries of what’s possible on the web.
+
+              <p className="text-gray-300 text-sm sm:text-base leading-7 mb-8">
+                I enjoy working with technologies like React, Angular,
+                Tailwind CSS, Node.js, and Express.js. I focus on writing
+                clean code, creating responsive interfaces, developing REST
+                APIs, and continuously improving my development skills through
+                practical projects.
               </p>
-              {/* cards  */}
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+              {/* About Cards */}
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
                 {aboutInfo.map((data, index) => (
-                  <div
+                  <motion.div
                     key={index}
-                    className="bg-dark-300 rounded-2xl p-6 transition-transform duration-300 hover:-translate-y-2 cursor-pointer"
+                    whileHover={{ y: -6 }}
+                    transition={{ duration: 0.25 }}
+                    className="group bg-dark-300/80 border border-white/5 rounded-2xl p-5 sm:p-6 hover:border-purple/40 transition-all duration-300"
                   >
-                    <div className="text-purple text-4xl mb-4">
+                    {/* Icon */}
+                    <div className="w-12 h-12 flex items-center justify-center rounded-xl bg-purple/10 text-purple text-2xl mb-4 group-hover:bg-purple group-hover:text-white transition-all duration-300">
                       <data.icon />
                     </div>
-                    <h3 className="text-xl font-semibold mb-3">{data.title}</h3>
-                    <p className="text-gray-400">{data.description}</p>
-                  </div>
+
+                    {/* Title */}
+                    <h4 className="text-lg font-semibold text-white mb-2">
+                      {data.title}
+                    </h4>
+
+                    {/* Description */}
+                    <p className="text-gray-400 text-sm leading-6">
+                      {data.description}
+                    </p>
+                  </motion.div>
                 ))}
               </div>
             </div>
           </motion.div>
+
         </div>
       </div>
-    </motion.div>
+    </motion.section>
   );
 };
 

@@ -1,8 +1,8 @@
 import { FaLightbulb, FaPaintBrush, FaCode, FaReact, FaServer, FaMobileAlt, FaTools, FaNodeJs, FaStripe, FaVuejs, FaFire, FaDatabase, FaCloud, FaRobot } from 'react-icons/fa';
 
 import profileImg from '../assets/profile.jpg';
-import projectImg1 from '../assets/project1.avif';
-import projectImg2 from '../assets/project2.avif';
+import projectImg1 from '../assets/project2a.jpg';
+import projectImg2 from '../assets/project1a.jpg';
 import projectImg3 from '../assets/project3.avif';
 import projectImg4 from '../assets/project4.avif';
 import projectImg5 from '../assets/project5.avif';
@@ -42,13 +42,13 @@ export const skills = [
     title: 'Frontend Development',
     icon: FaReact,
     description: 'Building responsive and interactive user interfaces with modern frameworks.',
-    tags: ['React', 'JavaScript', 'Tailwind CSS', 'Bootstrap']
+    tags: ['HTML5', 'CSS3', 'JavaScript', 'React.js', 'Angular.js', 'Tailwind CSS']
   },
   {
     title: 'Backend Development',
     icon: FaServer,
     description: 'Creating robust server-side applications and RESTful APIs.',
-    tags: ['Node.js', 'Express']
+    tags: ['Node.js', 'Express.js', 'REST API', 'JWT', 'Socket.IO']
   },
   {
     title: 'Database Management',
@@ -62,7 +62,7 @@ export const skills = [
     title: 'Tools & Technologies',
     icon: FaTools,
     description: 'Essential tools and technologies I use in my development workflow.',
-    tags: ['Git & GitHub', 'Firebase Tools', 'Netlify', 'Vercel']
+    tags: ['Git & GitHub', 'Firebase Tools', 'Netlify', 'Vercel', 'Render']
   }
 ];
 
@@ -70,7 +70,7 @@ export const skills = [
 
 export const projects = [
   {
-    title: "E-Commerce Platform",
+    title: "Food Delivery Website",
     description: "A full-featured online store with shopping cart, user authentication, and payment processing.",
     image: projectImg1,
     tech: ["HTML", "CSS", "JS"],
@@ -78,15 +78,15 @@ export const projects = [
     demo: "https://pizzadelevirysite.netlify.app/",
     code: "https://github.com/PiyushMishra9123/Food-Delivery",
   },
-  // {
-  //   title: "Task Management App",
-  //   description: "A productivity application with drag-and-drop functionality and real-time updates.",
-  //   image: projectImg2,
-  //   tech: ["Vue.js", "Firebase", "Tailwind CSS", "WebSockets"],
-  //   icons: [FaVuejs, FaFire, FaCloud , FaDatabase],
-  //   demo: "#",
-  //   code: "#",
-  // },
+  {
+    title: "E-Commerce Website",
+    description: "A responsive e-commerce platform where users can browse products, view product details, add items to the cart, and enjoy a smooth online shopping experience.",
+    image: projectImg2,
+    tech: ["React", "Node.js", "Express.js", "MongoDB"],
+    icons: [FaReact, FaNodeJs, FaDatabase],
+    demo: "https://ecommerce-website-six-beige.vercel.app/",
+    code: "https://github.com/PiyushMishra9123/Ecommerce-website",
+  },
   // {
   //   title: "Fitness Tracker",
   //   description: "A mobile app for tracking workouts, nutrition, and health metrics.",
@@ -105,24 +105,25 @@ export const projects = [
   //   demo: "#",
   //   code: "#",
   // },
-  {
-    title: "Chat App",
-    description: "A real-time chat application with group messaging, emojis, and file sharing.",
-    image: projectImg5,
-    tech: ["React", "Tailwind CSS", "Firebase"],
-    icons: [FaReact, FaNodeJs, FaDatabase ],
-    demo: "https://chat-app-gs-721ec.web.app/",
-    code: "https://github.com/PiyushMishra9123/Chat-App",
-  },
   // {
-  //   title: "AI Image Generator",
-  //   description: "Generate images using AI prompts powered by OpenAI's DALL·E model and Cloudinary.",
-  //   image: projectImg6,
-  //   tech: ["React", "OpenAI API", "Cloudinary", "Tailwind CSS"],
-  //   icons: [FaRobot, FaReact, FaCloud],
-  //   demo: "#",
-  //   code: "#",
-  // }
+  //   title: "Chat App",
+  //   description: "A real-time chat application with group messaging, emojis, and file sharing.",
+  //   image: projectImg5,
+  //   tech: ["React", "Tailwind CSS", "Firebase"],
+  //   icons: [FaReact, FaNodeJs, FaDatabase ],
+  //   demo: "https://chat-app-gs-721ec.web.app/",
+  //   code: "https://github.com/PiyushMishra9123/Chat-App",
+  // },
+  {
+  title: "AI Chat Assistant",
+  description: "AI-powered chat application with streaming replies, voice mode (TTS), PDF export, dark mode, and persistent chat history.",
+  image: projectImg4,
+  tech: ["React", "Node.js", "Express", "Tailwind CSS"],
+  icons: [FaRobot, FaReact, FaNodeJs],
+  demo: "https://talkio-frontend-ui.vercel.app/",
+  code: "https://github.com/PiyushMishra9123/talkio-frontend",  
+}
+
 ];
 
 
